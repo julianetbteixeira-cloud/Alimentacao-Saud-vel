@@ -1,0 +1,403 @@
+/* --- PÁGINA INÍCIO --- */
+
+/* --- PÁGINA INÍCIO --- */
+
+/* --- INÍCIO CHAMATIVO --- */
+
+#inicio {
+    width: 100%;
+    padding: 80px 20px;
+    text-align: center;
+    border-radius: 0 0 40px 40px;
+
+    /* Fundo chamativo com degradê */
+    background: linear-gradient(135deg, #f0d32c, #f09013, #2f6b2f);
+    color: white;
+
+    /* Efeito de profundidade */
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+#inicio h1 {
+    font-size: 100px;
+    font-weight: bold;
+    margin-bottom: 22px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+#inicio p {
+    font-size: 30px;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f8f2;
+    color: #333;
+}
+
+/* ============================
+   CABEÇALHO
+============================ */
+header {
+    background: #1f86a5;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ============================
+   HERO
+============================ */
+#hero {
+    padding: 40px;
+    text-align: center;
+    background: #dff5d8;
+    border-radius: 10px;
+    width: 90%;
+    margin: 20px auto;
+}
+
+/* ============================
+   CARROSSEL
+============================ */
+#carrossel {
+    position: relative;
+    width: 90%;
+    max-width: 750px;
+    margin: 40px auto;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    height: 350px;
+}
+
+#carrossel .slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+#carrossel .slides img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+#carrossel .prev,
+#carrossel .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.4);
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 22px;
+    border-radius: 50%;
+    transition: 0.2s;
+}
+
+#carrossel .prev { left: 10px; }
+#carrossel .next { right: 10px; }
+
+#carrossel .prev:hover,
+#carrossel .next:hover {
+    background: rgba(0,0,0,0.7);
+}
+
+/* ============================
+   GALERIA
+============================ */
+#galeria {
+    padding: 30px;
+    text-align: center;
+}
+
+#galeria a {
+    display: inline-block;
+    margin: 10px;
+    text-decoration: none;
+}
+
+#galeria img {
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+}
+
+#galeria img:hover {
+    transform: scale(1.05);
+}
+
+#galeria span {
+    display: block;
+    margin-top: 5px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* ============================
+   DICAS DE ALIMENTAÇÃO
+============================ */
+/* --- PÁGINA DICAS --- */
+
+/* --- DICAS COLORIDAS --- */
+
+#dicas {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+#dicas h2 {
+    font-size: 34px;
+    color: #2f6b2f;
+    margin-bottom: 30px;
+}
+
+.dicas-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* Cartões */
+.dica-card {
+    padding: 20px;
+    border-radius: 14px;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    text-align: left;
+}
+
+/* Cores diferentes */
+.dica1 {
+    background: linear-gradient(135deg, #6dd5ed, #2193b0); /* azul */
+}
+
+.dica2 {
+    background: linear-gradient(135deg, #f7971e, #ffd200); /* amarelo quente */
+}
+
+/* Hover */
+.dica-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.dica-card h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.dica-card ul {
+    padding-left: 20px;
+}
+
+.dica-card li {
+    margin-bottom: 6px;
+}
+
+
+
+/* ============================
+   OUTRAS DICAS
+============================ */
+#outras-dicas {
+    padding: 30px;
+    background: #f3be86;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 90%;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+#outras-dicas h2,
+#outras-dicas h3 {
+    color: #a65300;
+}
+
+/* ============================
+   RECEITAS
+============================ */
+/* --- PÁGINA RECEITAS --- */
+
+/* --- RECEITAS --- */
+
+#receitas {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+#receitas h2 {
+    font-size: 32px;
+    color: #2f6b2f;
+    margin-bottom: 30px;
+}
+
+.receitas-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.receita-card {
+    background: #e8f7e3;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: left;
+}
+
+.receita-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.receita-card h3 {
+    color: #3d8d1d;
+    margin-bottom: 10px;
+}
+
+.receita-card h4 {
+    margin-top: 15px;
+    color: #2f6b2f;
+}
+
+.receita-card ul {
+    padding-left: 20px;
+}
+
+.receita-card li {
+    margin-bottom: 6px;
+    color: #444;
+}
+
+
+
+/* ============================
+   RODAPÉ
+============================ */
+footer {
+    background: #4ba723;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 10px;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+footer p {
+    margin: 0;
+    font-weight: bold;
+}
+/* --- FORMULÁRIO DE CONTACTO --- */
+
+/* --- SECÇÃO DE CONTACTOS --- */
+
+#contactos {
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #e8f7e3;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#contactos h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #2f6b2f;
+}
+
+#contactos p {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #3d3d3d;
+}
+
+#contactos input,
+#contactos textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #b8d8b8;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#contactos input:focus,
+#contactos textarea:focus {
+    outline: none;
+    border-color: #4ba723;
+    box-shadow: 0 0 5px rgba(75,167,35,0.4);
+}
+
+#contactos button {
+    padding: 14px;
+    background: #4ba723;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#contactos button:hover {
+    background: #3d8d1d;
+}
+
+@media (max-width: 480px) {
+    #contactos {
+        padding: 40px;
+    }
+
+    #contactos button {
+        font-size: 16px;
+    }
+}
+    #inicio {
+        padding: 25px;
+    }
+
+    #inicio h1 {
+        font-size: 28px;
+    }
+
+    #inicio p {
+        font-size: 20px;
+    }
+}
