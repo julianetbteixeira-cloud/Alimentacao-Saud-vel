@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TÍTULO DA PÁGINA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Alimentação Saudável</h1>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="dicas.html">Dicas</a>
+            <a href="receitas.html">Receitas</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="contactos.html">Contactos</a>
+        </nav>
+    </header>
+
+    <!-- Aqui vai o conteúdo da página -->
+   <section id="contactos">
+    <h2>Envia uma mensagem</h2>
+    <p>Se quiseres entrar em contacto, preenche o formulário abaixo.</p>
+
+    <form action="https://formspree.io/f/mwvrkvdb" method="POST" style="display:flex; flex-direction:column; gap:15px;">
+        <label>Nome:</label>
+        <input type="text" name="nome" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Mensagem:</label>
+        <textarea name="mensagem" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Feito por Juliane — 2026</p>
+    </footer>
+
+</body>
+</html>
+
+
